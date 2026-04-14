@@ -1,0 +1,41 @@
+@{
+    ViewData["Title"] = "Tutoring calculator";
+    var rate = ViewBag.HourlyRate as decimal? ?? 45.00m;
+}
+
+<section class="mb-4">
+    <h1 class="h2 fw-semibold">Tutoring estimate</h1>
+    <p class="text-muted mb-0">
+        Enter how many hours of one-on-one help you want. Your total updates when you click calculate.
+    </p>
+</section>
+
+<div class="row justify-content-center">
+    <div class="col-lg-6">
+        <div class="card shadow-sm border-0 calculator-card">
+            <div class="card-body p-4">
+                <div class="mb-3">
+                    <label for="hours" class="form-label">Hours you need</label>
+                    <input type="text" class="form-control" id="hours" inputmode="decimal" autocomplete="off" placeholder="e.g. 2.5" />
+                    <div id="hoursError" class="text-danger small mt-1" role="alert"></div>
+                </div>
+                <div class="mb-3">
+                    <label for="hourlyRate" class="form-label">Rate per hour (USD)</label>
+                    <input type="text" class="form-control" id="hourlyRate" value="@rate.ToString("0.00")" readonly />
+                </div>
+                <button type="button" class="btn btn-hobby w-100 mb-3" id="calculateBtn">Calculate total</button>
+                <div class="mb-0">
+                    <label for="totalOutput" class="form-label">Estimated total</label>
+                    <input type="text" class="form-control" id="totalOutput" readonly placeholder="—" />
+                </div>
+            </div>
+        </div>
+        <p class="text-center mt-3 small text-muted">
+            <a asp-controller="Home" asp-action="Index">Back to the hobby page</a>
+        </p>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/calculator.js" asp-append-version="true"></script>
+}

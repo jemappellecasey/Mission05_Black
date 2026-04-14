@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <defs>
+    <linearGradient id="mtnSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87ceeb"/>
+      <stop offset="100%" stop-color="#e0f4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#mtnSky)"/>
+  <path d="M0 240 L120 80 L200 140 L280 60 L400 200 L400 240 Z" fill="#4a6741"/>
+  <path d="M0 240 L160 100 L240 160 L320 90 L400 180 L400 240 Z" fill="#2d4a3e"/>
+  <path d="M190 240 Q200 200 210 240" stroke="#8b7355" stroke-width="6" fill="none"/>
+</svg>
